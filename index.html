@@ -3,6 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0f6b5c">
+<link rel="icon" href="icon-192.png">
 <title>فلوسي</title>
 <meta name="claude:search" content="برنامج عربي لإدارة المال لصاحب الدخل اليومي. تسجل الوارد والمصروف بالدينار العراقي، وتشوف وين راحت الفلوس وكم جمعت نحو هدف ادخار.">
 <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;800&display=swap" rel="stylesheet">
@@ -193,5 +196,6 @@ $('aadd').onclick=()=>{const n=$('an').value.trim();if(!n||d.accs.some(c=>c.n===
 $('date').value=day(Date.now());
 draw();
 </script>
+<script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');</script>
 </body>
 </html>
